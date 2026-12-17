@@ -1,0 +1,13 @@
+name = "ai-study-survey"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+
+[[rules]]
+type = "Text"
+globs = ["**/*.html"]
+fallthrough = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ai-study-survey-db"
+database_id = "d4d04781-f944-493c-b316-785b8c9d6405"

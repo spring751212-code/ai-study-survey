@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 스터디 2기 만족도 조사</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;700;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f1f0ea,#0b1120);--paper:light-dark(#fdfdfb,#131b2f);--ink:light-dark(#131a2c,#eef0f5);--soft:light-dark(#545e73,#a7afc2);--faint:light-dark(#8991a5,#79819a);
+--line:light-dark(#dfded6,#263050);--line2:light-dark(#eceae1,#1b2438);--navy:light-dark(#1c2947,#3c5088);--gold:light-dark(#c9a668,#e3bd82);--goldink:light-dark(#8a6a2e,#f2ddac);
+--goldsoft:light-dark(#f4ead2,#2a2313);--ring:light-dark(rgba(201,166,104,.32),rgba(227,189,130,.3));--chip:light-dark(#fdfdfb,#182036);--err:light-dark(#b3432b,#e2836c);--num:light-dark(#1c2947,#f2ddac);
+--shadow:0 1px 2px rgba(19,26,44,.05),0 14px 34px -16px rgba(19,26,44,.22)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR","Apple SD Gothic Neo",sans-serif;padding-inline:20px;overflow-x:clip}
+.page{max-width:700px;margin:0 auto;padding-block:40px 100px}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}.disp{font-family:"Space Grotesk","Noto Sans KR",sans-serif}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="page">
+
+<style>
+.mast{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:30px}
+.mast .org{font-size:12px;color:var(--soft)}
+.mast .tag{font-size:12px;color:var(--goldink);background:var(--goldsoft);border:1px solid var(--ring);padding:4px 10px;border-radius:999px}
+h1{font-weight:900;font-size:clamp(30px,7vw,44px);line-height:1.16;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h1 .a{color:var(--goldink)}
+.lede{color:var(--soft);font-size:15.5px;line-height:1.75;margin:0 0 24px;max-width:56ch}
+.lede b{color:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:22px}
+@media(max-width:560px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 10px;text-align:center}
+.stat .n{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:19px;color:var(--num)}
+.stat .n small{font-size:12px}
+.stat .l{font-size:12px;color:var(--soft);margin-top:2px}
+.anon{display:flex;gap:12px;align-items:flex-start;background:var(--paper);border:1px dashed var(--line);border-radius:14px;padding:14px 16px;font-size:14px;color:var(--soft);line-height:1.7}
+.anon svg{flex:none;width:20px;height:20px;margin-top:2px}
+.anon b{color:var(--ink)}
+</style>
+<div class="mast">
+  <span class="org mono">안양대학교 전산정보원 · AI 스터디 2기</span>
+  <span class="tag mono">익명 · 약 5분</span>
+</div>
+<h1>12주 동안 <span class="a">함께해 주셔서</span><br>감사합니다.</h1>
+<p class="lede">AI 스터디 2기가 마무리되었습니다. 여러분의 솔직한 의견은 <b>3기 운영을 개선</b>하고 <b>2기 성과를 보고</b>하는 데 쓰입니다. 잘된 점도, 아쉬웠던 점도 편하게 적어 주세요.</p>
+<div class="stats">
+  <div class="stat"><div class="n">12<small>주</small></div><div class="l">운영 기간</div></div>
+  <div class="stat"><div class="n">10<small>명</small></div><div class="l">2기 멤버</div></div>
+  <div class="stat"><div class="n">매주 수</div><div class="l">정기 모임</div></div>
+  <div class="stat"><div class="n">대면</div><div class="l">실습 위주</div></div>
+</div>
+<div class="anon">
+  <svg viewBox="0 0 24 24" fill="none"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <span><b>이름·소속을 묻지 않습니다.</b> 응답은 모아서 통계로만 정리하며, 서술형 답변은 개인을 알아볼 수 있는 내용을 빼고 인용합니다. <span style="color:var(--err)">*</span> 표시 문항만 필수입니다.</span>
+</div>
+
+<style>
+form{margin-top:34px;background:var(--paper);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:28px 24px 24px}
+@media(max-width:480px){form{padding:22px 16px 18px}}
+.sec{padding-block:22px}
+.sec+.sec{border-top:1px solid var(--line2)}
+.sec:first-child{padding-top:0}
+.sec h2{font-size:19px;font-weight:800;margin:0 0 4px}
+.sec .hint{font-size:14px;color:var(--soft);margin:0 0 18px}
+.sec .step{font-family:"Space Grotesk",sans-serif;font-size:13px;font-weight:700;color:var(--goldink);background:var(--goldsoft);border-radius:999px;width:26px;height:26px;display:inline-flex;align-items:center;justify-content:center;margin-bottom:10px}
+.q{margin-bottom:22px}
+.q:last-child{margin-bottom:0}
+.q>.t{display:block;font-size:15px;font-weight:700;margin-bottom:10px;line-height:1.55}
+.q .req{color:var(--err);margin-left:2px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{font:inherit;font-size:14px;font-weight:600;min-height:44px;padding:9px 14px;border-radius:10px;border:1px solid var(--line);background:var(--chip);color:var(--soft);cursor:pointer;transition:all .16s ease}
+.opt:hover{border-color:var(--gold);color:var(--ink)}
+.opt:focus-visible{outline:none;box-shadow:0 0 0 3px var(--ring);border-color:var(--gold)}
+.opt.on{background:var(--navy);border-color:var(--navy);color:#fff;font-weight:700}
+.likert{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.likert .opt{padding:8px 2px;text-align:center;font-family:"Space Grotesk",sans-serif;font-size:16px}
+.ends{display:flex;justify-content:space-between;font-size:12.5px;color:var(--faint);margin-top:6px}
+.nps{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:4px}
+.nps .opt{padding:8px 0;text-align:center;font-family:"Space Grotesk",sans-serif;font-size:14px;border-radius:8px}
+@media(max-width:480px){.nps{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.pair{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;background:var(--bg);border-radius:14px;padding:14px}
+.pair .sub{font-size:13.5px;font-weight:700;color:var(--soft);margin-bottom:8px}
+textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:11px;padding:11px 13px;min-height:96px;resize:vertical;line-height:1.6}
+textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px var(--ring);background:var(--paper)}
+.err{display:none;font-size:13px;color:var(--err);margin-top:6px}
+.q.bad .err{display:block}
+.q.bad .opt{border-color:var(--err)}
+.bar{display:flex;flex-direction:column;align-items:flex-end;gap:10px;margin-top:22px;padding-top:18px;border-top:1px solid var(--line2)}
+.go{font:inherit;font-weight:700;font-size:15px;min-height:48px;padding:12px 24px;border-radius:999px;border:0;background:var(--navy);color:#fff;cursor:pointer;display:inline-flex;align-items:center;gap:8px;box-shadow:0 10px 22px -12px rgba(28,41,71,.55);transition:transform .15s ease}
+.go:hover{transform:translateY(-2px)}
+.go:focus-visible{outline:none;box-shadow:0 0 0 3px var(--ring)}
+.go[data-busy="1"]{pointer-events:none;opacity:.85}
+.spin{width:14px;height:14px;border-radius:50%;border:2px solid rgba(255,255,255,.35);border-top-color:#fff;animation:spin .7s linear infinite;display:none}
+.go[data-busy="1"] .spin{display:inline-block}
+@keyframes spin{to{transform:rotate(360deg)}}
+.fail{display:none;font-size:13px;color:var(--err);text-align:right}
+.fail.show{display:block}
+.prog{font-size:13px;color:var(--faint)}
+</style>
+<form id="f" novalidate>
+
+  <div class="sec">
+    <div class="step">1</div>
+    <h2>전반적인 만족도</h2>
+    <p class="hint">2기 스터디 전체를 돌아보며 답해 주세요.</p>
+    <div class="q" data-k="overall" data-req="1"><span class="t">2기 스터디에 전반적으로 얼마나 만족하십니까?<span class="req">*</span></span><div class="likert"></div><div class="ends"><span>매우 불만족</span><span>매우 만족</span></div><div class="err">하나를 선택해 주세요.</div></div>
+    <div class="q" data-k="recommend" data-req="1"><span class="t">이 스터디를 동료 교직원에게 추천할 의향은 어느 정도입니까?<span class="req">*</span></span><div class="nps"></div><div class="ends"><span>0 전혀 없음</span><span>10 적극 추천</span></div><div class="err">하나를 선택해 주세요.</div></div>
+  </div>
+
+  <div class="sec">
+    <div class="step">2</div>
+    <h2>학습 내용</h2>
+    <p class="hint">공통과제(클로드·클로드 코워크)와 실습 내용에 대한 질문입니다.</p>
+    <div class="q" data-k="topicFit" data-req="1"><span class="t">학습 주제는 내 업무에 적합했다.<span class="req">*</span></span><div class="likert"></div><div class="ends"><span>전혀 아니다</span><span>매우 그렇다</span></div><div class="err">하나를 선택해 주세요.</div></div>
+    <div class="q" data-k="level" data-req="1"><span class="t">학습 난이도는 어땠습니까?<span class="req">*</span></span><div class="opts" data-o="너무 쉬웠다|조금 쉬웠다|적절했다|조금 어려웠다|너무 어려웠다"></div><div class="err">하나를 선택해 주세요.</div></div>
+    <div class="q" data-k="practice" data-req="1"><span class="t">실습 위주의 진행 방식은 이해와 활용에 도움이 되었다.<span class="req">*</span></span><div class="likert"></div><div class="ends"><span>전혀 아니다</span><span>매우 그렇다</span></div><div class="err">하나를 선택해 주세요.</div></div>
+    <div class="q" data-k="bestPart"><label class="t" for="bestPart">가장 도움이 된 내용이나 활동은 무엇이었습니까?</label><textarea id="bestPart" placeholder="예) 내 업무 파일로 직접 해 본 자동화 실습"></textarea></div>
+  </div>
+
+  <div class="sec">
+    <div class="step">3</div>
+    <h2>업무 적용과 변화</h2>
+    <p class="hint">스터디가 실제 업무에 어떤 변화를 만들었는지 알려 주세요. 성과 보고의 핵심 자료가 됩니다.</p>
+    <div class="q" data-k="skill" data-req="1"><span class="t">나의 AI 활용 역량을 스스로 평가한다면?<span class="req">*</span></span>
+      <div class="pair">
+        <div data-k="skillBefore"><div class="sub">스터디 시작 전</div><div class="likert"></div></div>
+        <div data-k="skillAfter"><div class="sub">스터디를 마친 지금</div><div class="likert"></div></div>
+        <div class="ends" style="margin-top:0"><span>1 거의 못 씀</span><span>5 업무에 능숙하게 활용</span></div>
+      </div>
+      <div class="err">시작 전과 지금을 모두 선택해 주세요.</div></div>
+    <div class="q" data-k="useNow" data-req="1"><span class="t">스터디 이후 실제 업무에 AI를 활용하고 있다.<span class="req">*</span></span><div class="likert"></div><div class="ends"><span>전혀 아니다</span><span>매우 그렇다</span></div><div class="err">하나를 선택해 주세요.</div></div>
+    <div class="q" data-k="timeSaved" data-req="1"><span class="t">AI 활용으로 체감하는 업무시간 절감은 어느 정도입니까?<span class="req">*</span></span><div class="opts" data-o="아직 없음|주 1시간 미만|주 1~3시간|주 3~5시간|주 5시간 이상"></div><div class="err">하나를 선택해 주세요.</div></div>
+    <div class="q" data-k="cases"><label class="t" for="cases">실제 업무에 적용한 사례가 있다면 적어 주세요.</label><textarea id="cases" placeholder="예) 매주 작성하던 현황 보고서를 클로드로 정리해 작성 시간이 줄었다"></textarea></div>
+  </div>
+
+  <div class="sec">
+    <div class="step">4</div>
+    <h2>운영 방식</h2>
+    <p class="hint">매주 수요일 대면 실습으로 진행한 운영에 대한 질문입니다.</p>
+    <div class="q" data-k="schedule" data-req="1"><span class="t">매주 수요일 정기 모임 일정은 적절했다.<span class="req">*</span></span><div class="likert"></div><div class="ends"><span>전혀 아니다</span><span>매우 그렇다</span></div><div class="err">하나를 선택해 주세요.</div></div>
+    <div class="q" data-k="inPerson" data-req="1"><span class="t">대면으로 진행한 방식은 학습에 효과적이었다.<span class="req">*</span></span><div class="likert"></div><div class="ends"><span>전혀 아니다</span><span>매우 그렇다</span></div><div class="err">하나를 선택해 주세요.</div></div>
+    <div class="q" data-k="duration" data-req="1"><span class="t">1회 모임 시간은 어땠습니까?<span class="req">*</span></span><div class="opts" data-o="짧았다|적절했다|길었다"></div><div class="err">하나를 선택해 주세요.</div></div>
+    <div class="q" data-k="support" data-req="1"><span class="t">AI 계정 등 학습에 필요한 지원은 충분했다.<span class="req">*</span></span><div class="likert"></div><div class="ends"><span>전혀 아니다</span><span>매우 그렇다</span></div><div class="err">하나를 선택해 주세요.</div></div>
+    <div class="q" data-k="peers" data-req="1"><span class="t">멤버 간 정보 공유와 협업이 활발했다.<span class="req">*</span></span><div class="likert"></div><div class="ends"><span>전혀 아니다</span><span>매우 그렇다</span></div><div class="err">하나를 선택해 주세요.</div></div>
+  </div>
+
+  <div class="sec">
+    <div class="step">5</div>
+    <h2>3기를 위한 의견</h2>
+    <p class="hint">다음 기수를 더 좋게 만들기 위한 의견을 들려주세요.</p>
+    <div class="q" data-k="next" data-req="1"><span class="t">3기가 열린다면 참여할 의향이 있습니까?<span class="req">*</span></span><div class="opts" data-o="참여하고 싶다|멘토·도우미로 돕고 싶다|아직 모르겠다|참여하지 않겠다"></div><div class="err">하나를 선택해 주세요.</div></div>
+    <div class="q" data-k="nextTopics"><label class="t" for="nextTopics">3기에서 다루었으면 하는 주제가 있습니까?</label><textarea id="nextTopics" placeholder="예) 엑셀 데이터 분석 자동화, 부서 공통 업무 에이전트 만들기"></textarea></div>
+    <div class="q" data-k="improve"><label class="t" for="improve">아쉬웠던 점이나 개선이 필요한 점을 자유롭게 적어 주세요.</label><textarea id="improve" placeholder="운영 방식, 진행 속도, 자료, 지원 등 무엇이든 좋습니다"></textarea></div>
+  </div>
+
+  <div class="bar">
+    <span class="prog" id="prog"></span>
+    <button type="submit" class="go" id="go"><span class="spin"></span><span>응답 제출</span></button>
+    <div class="fail" id="fail">제출에 실패했습니다. 잠시 후 다시 시도해 주세요. 계속 실패하면 전산정보원 최영춘 부장에게 문의해 주세요.</div>
+  </div>
+</form>
+
+<style>
+.done{display:none;text-align:center;margin-top:34px;background:var(--paper);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:40px 20px}
+.done.show{display:block}
+.done .ck{width:56px;height:56px;margin:0 auto 16px;border-radius:50%;background:var(--goldsoft);display:flex;align-items:center;justify-content:center;animation:pop .55s cubic-bezier(.34,1.56,.64,1)}
+@keyframes pop{from{transform:scale(.4);opacity:0}to{transform:scale(1);opacity:1}}
+.done h2{font-weight:900;font-size:22px;margin:0 0 8px}
+.done p{color:var(--soft);font-size:15px;margin:0}
+.foot{margin-top:22px;font-size:13px;color:var(--soft);text-align:center}
+</style>
+<div class="done" id="done">
+  <div class="ck"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M4 12.5L9.5 18L20 6" stroke="var(--goldink)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <h2>소중한 의견 감사합니다</h2>
+  <p>응답이 제출되었습니다.<br>보내주신 의견은 3기 운영에 꼭 반영하겠습니다.</p>
+</div>
+<p class="foot">AI 스터디 2기 만족도 조사 · 문의 전산정보원 최영춘</p>
+</div>
+
+<script>
+{
+const ans={};
+const form=document.getElementById('f'),go=document.getElementById('go'),fail=document.getElementById('fail'),prog=document.getElementById('prog'),done=document.getElementById('done');
+const btn=(v,l)=>'<button type="button" class="opt" data-v="'+v+'" aria-pressed="false">'+l+'</button>';
+document.querySelectorAll('.likert').forEach(el=>{el.innerHTML=[1,2,3,4,5].map(n=>btn(n,n)).join('')});
+document.querySelectorAll('.nps').forEach(el=>{el.innerHTML=[...Array(11).keys()].map(n=>btn(n,n)).join('')});
+document.querySelectorAll('.opts[data-o]').forEach(el=>{el.innerHTML=el.dataset.o.split('|').map(o=>btn(o,o)).join('')});
+const keyOf=b=>b.closest('[data-k]').dataset.k;
+const paint=()=>{document.querySelectorAll('.opt').forEach(b=>{const on=String(ans[keyOf(b)])===b.dataset.v;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
+  const req=[...document.querySelectorAll('.q[data-req]')];prog.textContent='필수 '+req.filter(ok).length+' / '+req.length+' 응답';};
+const ok=q=>q.dataset.k==='skill'?(ans.skillBefore!=null&&ans.skillAfter!=null):ans[q.dataset.k]!=null;
+form.addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;const k=keyOf(b);const v=b.dataset.v;ans[k]=/^[0-9]+$/.test(v)?Number(v):v;const q=b.closest('.q');if(ok(q))q.classList.remove('bad');paint();});
+paint();
+const LS='aiStudy2Survey';
+let sent=false;try{sent=localStorage.getItem(LS)==='1'}catch(e){}
+if(sent){form.style.display='none';done.classList.add('show');done.querySelector('p').innerHTML='이 브라우저에서는 이미 응답을 제출하셨습니다.<br>참여해 주셔서 감사합니다.';}
+form.addEventListener('submit',e=>{
+  e.preventDefault();
+  if(go.dataset.busy==='1')return;
+  const bad=[...document.querySelectorAll('.q[data-req]')].filter(q=>!ok(q));
+  bad.forEach(q=>q.classList.add('bad'));
+  if(bad.length){bad[0].scrollIntoView({behavior:'smooth',block:'center'});return;}
+  go.dataset.busy='1';fail.classList.remove('show');
+  const rec=Object.assign({},ans);
+  ['bestPart','cases','nextTopics','improve'].forEach(id=>{rec[id]=document.getElementById(id).value.trim()});
+  const bust=()=>{go.removeAttribute('data-busy');fail.classList.add('show')};
+  const ctl=new AbortController();const tm=setTimeout(()=>ctl.abort(),12000);
+  fetch('/api/submit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(rec),signal:ctl.signal})
+  .then(r=>{clearTimeout(tm);if(!r.ok)throw new Error(r.status);
+    try{localStorage.setItem(LS,'1')}catch(e){}
+    form.reset();for(const k in ans)delete ans[k];paint();
+    form.style.display='none';done.classList.add('show');done.scrollIntoView({behavior:'smooth',block:'center'});
+  }).catch(()=>{clearTimeout(tm);bust()});
+});
+}
+</script>
+
+</body>
+</html>
