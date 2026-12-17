@@ -172,12 +172,18 @@ textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px var(--
 @keyframes pop{from{transform:scale(.4);opacity:0}to{transform:scale(1);opacity:1}}
 .done h2{font-weight:900;font-size:22px;margin:0 0 8px}
 .done p{color:var(--soft);font-size:15px;margin:0}
+.again{margin-top:22px;font:inherit;font-weight:700;font-size:15px;min-height:48px;padding:12px 22px;border-radius:999px;border:1px solid var(--line);background:var(--chip);color:var(--ink);cursor:pointer}
+.again:hover{border-color:var(--gold)}
+.again:focus-visible{outline:none;box-shadow:0 0 0 3px var(--ring)}
+.done .note{margin-top:10px;font-size:13px;color:var(--faint)}
 .foot{margin-top:22px;font-size:13px;color:var(--soft);text-align:center}
 </style>
 <div class="done" id="done">
   <div class="ck"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M4 12.5L9.5 18L20 6" stroke="var(--goldink)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
   <h2>소중한 의견 감사합니다</h2>
   <p>응답이 제출되었습니다.<br>보내주신 의견은 3기 운영에 꼭 반영하겠습니다.</p>
+  <button type="button" class="again" id="again">새 응답 작성</button>
+  <div class="note">같은 기기에서 다른 분이 응답하실 때 눌러 주세요.</div>
 </div>
 <p class="foot">AI 스터디 2기 만족도 조사 · 문의 전산정보원 최영춘</p>
 </div>
@@ -197,8 +203,14 @@ const ok=q=>q.dataset.k==='skill'?(ans.skillBefore!=null&&ans.skillAfter!=null):
 form.addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;const k=keyOf(b);const v=b.dataset.v;ans[k]=/^[0-9]+$/.test(v)?Number(v):v;const q=b.closest('.q');if(ok(q))q.classList.remove('bad');paint();});
 paint();
 const LS='aiStudy2Survey';
+const msgP=done.querySelector('p'),msg=msgP.innerHTML;
 let sent=false;try{sent=localStorage.getItem(LS)==='1'}catch(e){}
-if(sent){form.style.display='none';done.classList.add('show');done.querySelector('p').innerHTML='이 브라우저에서는 이미 응답을 제출하셨습니다.<br>참여해 주셔서 감사합니다.';}
+if(sent){form.style.display='none';done.classList.add('show');msgP.innerHTML='이 기기에서 이미 응답이 제출되었습니다.<br>참여해 주셔서 감사합니다.';}
+document.getElementById('again').addEventListener('click',()=>{try{localStorage.removeItem(LS)}catch(e){}
+  form.reset();for(const k in ans)delete ans[k];document.querySelectorAll('.q.bad').forEach(q=>q.classList.remove('bad'));
+  go.removeAttribute('data-busy');fail.classList.remove('show');paint();
+  msgP.innerHTML=msg;done.classList.remove('show');form.style.display='';window.scrollTo({top:0,behavior:'smooth'});
+});
 form.addEventListener('submit',e=>{
   e.preventDefault();
   if(go.dataset.busy==='1')return;
